@@ -1,0 +1,47 @@
+ .feedback-banner{
+    width:min(1100px,94%);
+    margin:40px auto 20px;
+    padding:32px 22px;
+    background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    backdrop-filter: blur(8px);
+    border-radius:16px;
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:0 8px 24px rgba(0,0,0,0.3);
+    text-align:center;
+  }
+
+  .fb-content h2{
+    font-size:24px;
+    margin-bottom:8px;
+    background:linear-gradient(90deg,#7c3aed,#06b6d4);
+     background-clip: text;            /* Just to satisfy validator (won't work) */
+  -webkit-background-clip: text;    /* Real working property */
+  -webkit-text-fill-color: transparent;
+    color:transparent;
+    font-weight:800;
+  }
+
+  .fb-content p{
+    font-size:15px;
+    color:#cbd5e1;
+    margin-bottom:16px;
+    line-height:1.5;
+  }
+
+  .fb-btn{
+    display:inline-block;
+    padding:10px 20px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:700;
+    text-decoration:none;
+    background:linear-gradient(90deg,#06b6d4,#7c3aed);
+    color:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    transition:0.2s;
+  }
+
+  .fb-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 28px rgba(0,0,0,0.6);
+  }

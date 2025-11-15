@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NotesShare - Notes Library</title>
+  <link rel="icon" type="logo/png" href="logo/logo.png" >
+</head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="feedback.css">
+<body>
+
+  <!-- Navbar by shivam -->
+   <header class="navbar" role="banner">
+    <!-- Logo / Brand -->
+    <a href="#" class="brand" aria-label="NotesShare - Home">
+      <div class="logo-mark">NS</div>
+      <div>
+        <h1>NotesShare</h1>
+        <p>Handy notes for every student</p>
+      </div>
+    </a>
+
+    <!-- Mobile toggle (CSS only) -->
+    <input id="nav-toggle" type="checkbox" aria-hidden="true" />
+    <label for="nav-toggle" title="Open menu" style="cursor:pointer">
+      <div class="hamburger" aria-hidden="true">
+        <span></span>
+      </div>
+    </label>
+
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a class="active" href="#">Home</a></li>
+        <li><a href="#">Notes</a></li>
+        <li><a href="#">Upload</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- CTA -->
+    <a href="#" class="btn-upload" title="Upload notes">Upload Notes</a>
+  </header>
+
+ 
+
+  <!-- Controls: search + selects -->
+  <section class="controls" >
+    <label class="search-wrap" for="q">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 21l-4.35-4.35" stroke="#e6eef8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="11" cy="11" r="6" stroke="#e6eef8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></circle></svg>
+      <input id="q" placeholder="Search notes, topics, authors..." aria-label="Search notes" />
+    </label>
+
+    <select id="course" class="select" aria-label="Select course">
+      <option value="all">All Courses</option>
+      <option value="bca">BCA</option>
+      <option value="bba">BBA</option>
+      <option value="bsc">BSc</option>
+    </select>
+
+    <select id="semester" class="select" aria-label="Select semester">
+      <option value="all">All Semesters</option>
+      <option value="sem1">Sem 1</option>
+      <option value="sem2">Sem 2</option>
+      <option value="sem3">Sem 3</option>
+      <option value="sem4">Sem 4</option>
+        <option value="sem5">Sem 5</option>
+        <option value="sem6">Sem 6</option>
+    </select>
+
+    <button id="clear" class="btn-primary">Clear</button>
+  </section>
+
+  <!-- Quick filter chips -->
+  <section class="filters" aria-label="Quick filters" id="chips">
+    <div class="chip" data-course="bca">BCA</div>
+    <div class="chip" data-course="bba">BBA</div>
+    <div class="chip" data-course="bsc">BSc</div>
+    <div class="chip" data-sem="sem1">Sem 1</div>
+    <div class="chip" data-sem="sem2">Sem 2</div>
+    <div class="chip" data-sem="sem3">Sem 3</div>
+    <div class="chip" data-sem="sem4">Sem 4</div>
+    <div class="chip" data-sem="sem5">Sem 5</div>
+    <div class="chip" data-sem="sem6">Sem 6</div>
+   
+
+  </section>
+
+  <!-- Grid of note cards (demo items) -->
+  <main class="grid" id="grid" aria-live="polite">
+
+    <!-- Example card (BCA, Sem 1) -->
+    <article class="card" data-title="Introduction to DBMS" data-course="bca" data-sem="sem5">
+      <div class="thumb">PDF</div>
+      <div class="meta">
+        <div>
+          <div class="title">Introduction to DBMS</div>
+          <div class="sub">BCA • Sem 5 </div>
+        </div>
+        <!-- <div class="sub">Uploaded: 05 Jul 2025</div> -->
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-view" href="pdf.html" title="View" role="button">View</a>
+        <a class="btn btn-download" href="pdf.html"  title="Download">Download</a>
+      </div>
+    </article>
+
+    <!-- Example card (BCA, Sem 2) -->
+    <article class="card" data-title="Java Programming and Dynamic webpage Design" data-course="bca" data-sem="sem5">
+      <div class="thumb">PDF</div>
+      <div class="meta">
+        <div>
+          <div class="title">Java Programming and Dynamic webpage Design</div>
+          <div class="sub">BCA • Sem 5 </div>
+        </div>
+        <!-- <div class="sub">Uploaded: 12 Aug 2025</div> -->
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-view" href="pdf2.html">View</a>
+        <a class="btn btn-download" href="pdf2.html" >Download</a>
+      </div>
+    </article>
+
+    <!-- Example card (BBA, Sem 1) -->
+    <article class="card" data-title="Computer Network" data-course="BCA" data-sem="sem5">
+      <div class="thumb"> PDF</div>
+      <div class="meta">
+        <div>
+          <div class="title">Computer Network</div>
+          <div class="sub">BCA • Sem 5 </div>
+        </div>
+        <!-- <div class="sub">Uploaded: 18 Jun 2025</div> -->
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-view" href="pdf3.html">View</a>
+        <a class="btn btn-download" href="pdf3.html" >Download</a>
+      </div>
+    </article>
+
+    <!-- Example card (BSc, Sem 3) -->
+    <article class="card" data-title="CCSU Improtant Question" data-course="BCA bba" data-sem="sem1 sem2 sem3 sem4 sem5 sem6">
+      <div class="thumb">PDF</div>
+      <div class="meta">
+        <div>
+          <div class="title">CCSU Improtant Question</div>
+          <div class="sub">CCSU</div>
+        </div>
+        <div class="sub"></div>
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-view" href="https://www.ccsustudy.com/" target="_blank">View</a>
+        <a class="btn btn-download" href="https://www.ccsustudy.com/" target="_blank" >Download</a>
+      </div>
+    </article>
+
+    <!-- Example card (BCA, Sem 3) -->
+    <article class="card" data-title="BCA Improtant Question" data-course="bca" data-sem="sem5">
+      <div class="thumb">PDF</div>
+      <div class="meta">
+        <div>
+          <div class="title">BCA Improtant Question</div>
+          <div class="sub">BCA • Sem 5 </div>
+        </div>
+        
+
+      </div>
+      <div class="card-actions">
+        <a class="btn btn-view" href="imp.html">View</a>
+        <a class="btn btn-download" href="imp.html">Download</a>
+      </div>
+    </article>
+
+  </main>
+
+  <div class="empty" id="empty" style="display:none">Koi notes nahi mile. Filters clear kar ke dobara try karein.</div>
+
+ 
+<section class="feedback-banner">
+  <div class="fb-content">
+    <h2>Help Us Improve NotesShare</h2>
+    <p>
+      Aapko NotesShare ka experience kaisa laga? Hum is platform ko aur improve karne ka plan kar rahe hain, jisme hum multiple colleges, new classes aur student-uploaded notes ko add karna chahte hain. Kripya apna honest feedback share karein, taaki hum website ko aur behtar bana sakein.
+    </p>
+    <a href="feedback.html" class="fb-btn">Give Feedback</a>
+  </div>
+</section>
+
+
+    <footer class="site-footer">
+  <div class="footer-container">
+
+    <div class="footer-about">
+      <h3>About </h3>
+      <p>
+        <strong>NotesShare</strong> is a free educational platform created for students to easily
+        <strong>upload, read and download study notes</strong> of all subjects.
+        Our goal is to make learning simple and accessible for everyone.
+      </p>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:shivamofficial@gmail.com">shivamjatav7536@gmail@gmail.com</a></li>
+        <li><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com/er._shivam_jatav" target="_blank">@er._shivam_jatav</a></li>
+        <li><i class="fa-solid fa-phone"></i> +91-7500****12</li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/">Notes</a></li>
+        <li><a href="/">Upload Notes</a></li>
+      
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 <strong>NotesShare</strong> | Developed by Shivam Kumar , Tanushak Chaudhary , Kartik Sharma , Oskar Baghel</p>
+  </div>
+</footer>
+
+
+
+
+
+  
+  <script>
+    (function(){
+      const q = document.getElementById('q');
+      const course = document.getElementById('course');
+      const sem = document.getElementById('semester');
+      const grid = document.getElementById('grid');
+      const clear = document.getElementById('clear');
+      const chips = document.getElementById('chips');
+      const empty = document.getElementById('empty');
+
+      const cards = Array.from(grid.querySelectorAll('.card'));
+
+      function normalize(s){return String(s||'').toLowerCase().trim();}
+
+      function applyFilter(){
+        const query = normalize(q.value);
+        const c = course.value;
+        const s = sem.value;
+
+        let visible = 0;
+        cards.forEach(card => {
+          const title = normalize(card.dataset.title);
+          const cc = card.dataset.course || '';
+          const ss = card.dataset.sem || '';
+
+          const matchesQuery = query === '' || title.includes(query) || normalize(card.querySelector('.sub')?.textContent).includes(query);
+          const matchesCourse = c === 'all' || cc === c;
+          const matchesSem = s === 'all' || ss === s;
+
+          if(matchesQuery && matchesCourse && matchesSem){
+            card.style.display = '';
+            visible++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+        empty.style.display = visible === 0 ? '' : 'none';
+      }
+
+      // events
+      q.addEventListener('input', applyFilter);
+      course.addEventListener('change', applyFilter);
+      sem.addEventListener('change', applyFilter);
+      clear.addEventListener('click', function(){ q.value=''; course.value='all'; sem.value='all'; applyFilter(); });
+
+      // chips interaction
+      chips.addEventListener('click', function(e){
+        const chip = e.target.closest('.chip');
+        if(!chip) return;
+        const courseVal = chip.dataset.course;
+        const semVal = chip.dataset.sem;
+
+        if(courseVal){
+          // toggle selection in course select
+          if(course.value === courseVal) course.value = 'all'; else course.value = courseVal;
+        }
+        if(semVal){
+          if(sem.value === semVal) sem.value = 'all'; else sem.value = semVal;
+        }
+        // visual active state
+        Array.from(chips.querySelectorAll('.chip')).forEach(c => c.classList.remove('active'));
+        if(courseVal){
+          const activeChip = chips.querySelector('.chip[data-course="'+course.value+'"]');
+          if(activeChip && course.value!=='all') activeChip.classList.add('active');
+        }
+        if(semVal){
+          const activeChip = chips.querySelector('.chip[data-sem="'+sem.value+'"]');
+          if(activeChip && sem.value!=='all') activeChip.classList.add('active');
+        }
+        applyFilter();
+      });
+
+      // initial run
+      applyFilter();
+
+      // Accessibility: allow enter key in search to focus first visible view button
+      q.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); const first = cards.find(c=>c.style.display!=='none'); if(first){ const btn = first.querySelector('.btn-view'); if(btn) btn.focus(); } }});
+
+    })();
+  </script>
+</body>
+</html>
